@@ -6,49 +6,23 @@
   <title>Research · Advay Kadam</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Courier+Prime:ital@0;1&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="site.css" />
 </head>
 <body>
 
-  <!-- SIDEBAR -->
-  <aside class="sidebar">
-    <a class="sidebar-name" href="index.html">Advay<br>Kadam</a>
-
-    <div class="sidebar-icons">
-      <a href="https://github.com/Advay-K1" target="_blank" rel="noopener" title="GitHub">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-        </svg>
-      </a>
-      <a href="https://www.linkedin.com/in/advay-kadam/" target="_blank" rel="noopener" title="LinkedIn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-          <rect x="2" y="9" width="4" height="12"/>
-          <circle cx="4" cy="4" r="2"/>
-        </svg>
-      </a>
-      <a href="mailto:advay.kadam10@gmail.com" title="Email">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-          <polyline points="22,6 12,13 2,6"/>
-        </svg>
-      </a>
-    </div>
-
-    <nav class="sidebar-nav">
-      <a href="index.html">me</a>
-      <a href="research.html" class="active">research</a>
-      <a href="industry.html">industry</a>
-    </nav>
-
-    <div class="sidebar-bottom">
-      <a class="sidebar-cv" href="CV/Advay_Kadam.pdf" target="_blank" rel="noopener">Curriculum Vitae ↗</a>
-    </div>
-  </aside>
-
   <!-- MAIN -->
   <main class="content">
+    <header class="site-header">
+      <a class="site-name" href="index.html">Advay Kadam</a>
+      <nav class="site-nav">
+        <a href="index.html">me</a>
+        <a href="research.html" class="active">research</a>
+        <a href="industry.html">industry</a>
+        <a href="CV/Advay_Kadam.pdf" target="_blank" rel="noopener">cv&nbsp;↗</a>
+      </nav>
+    </header>
+
     <h1 class="page-title">Research</h1>
 
     <section>
@@ -57,9 +31,9 @@
         <div class="research-area">
           <div class="research-area-bar"></div>
           <div>
-            <p class="research-area-title">Visiting Researcher @ Catalyst Group, Carnegie Mellon University</p>
+            <p class="research-area-title">Visiting Researcher @ Catalyst Group, Carnegie Mellon University <span style="font-weight:300; color:var(--text-muted)">&middot; PI: Dr. Zhihao Jia</span></p>
             <p class="research-area-desc">
-              Formalizing the semantics of PTX asynchronous synchronization primitives (mbarrier, warp specialization) to verify race and deadlock freedom in optimized NVIDIA Hopper GPU kernels.
+              Co-created <a href="https://sentryward.io/" target="_blank" rel="noopener">SentryWard</a>, a deadlock detection framework for warp-specialized NVIDIA Blackwell kernels.
             </p>
           </div>
         </div>
@@ -67,9 +41,9 @@
         <div class="research-area">
           <div class="research-area-bar"></div>
           <div>
-            <p class="research-area-title">Machine Learning Systems Researcher @ Supercomputing System & AI Lab</p>
+            <p class="research-area-title">Machine Learning Systems Researcher @ Supercomputing Systems & AI Lab, UIUC <span style="font-weight:300; color:var(--text-muted)">&middot; PI: Dr. Minjia Zhang</span></p>
             <p class="research-area-desc">
-             Developing fused training kernels for Mixture-of-Experts models on AWS Trainium via the Neuron Kernel Interface, using PyTorch Profiler to identify and target high-frequency transformer primitives for kernel-fusion optimizations that improve training throughput.
+              Co-developed NeuronRL, the first agentic reinforcement learning framework on AWS Trainium.
             </p>
           </div>
         </div>
@@ -87,9 +61,57 @@
       </div>
     </section>
 
+    <section>
+      <h2 class="section-heading">Publications &amp; Preprints</h2>
+      <div class="research-areas">
+
+        <div class="research-area">
+          <div class="research-area-bar"></div>
+          <div>
+            <p class="research-area-title">SentryWard: Formal Verification of Warp-Specialized GPU Kernels</p>
+            <p class="research-area-desc">
+              M. Wu, S. Vennam, S. Mell, <strong>A. Kadam</strong>, Z. Zhou, &hellip;, Z. Jia.<br>
+              <em>Under review, OSDI 2027</em> &middot; <a href="https://arxiv.org/abs/2611.33817" target="_blank" rel="noopener">[paper]</a> <a href="https://sentryward.io/" target="_blank" rel="noopener">[blog]</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="research-area">
+          <div class="research-area-bar"></div>
+          <div>
+            <p class="research-area-title">NeuronRL: Enabling Efficient Agentic Reinforcement Learning on AWS Trainium</p>
+            <p class="research-area-desc">
+              Z. Cai, M. Omer Sajid, X. Zhang, V. Patel, <strong>A. Kadam</strong>, &hellip;, M. Zhang.<br>
+              <em>Under review, MLSys 2027</em>
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
     <footer>
       <span>© Advay Kadam</span>
-      <a href="https://github.com/Advay-K1" target="_blank" rel="noopener">GitHub</a>
+      <div class="footer-icons">
+        <a href="https://github.com/Advay-K1" target="_blank" rel="noopener" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/advay-kadam/" target="_blank" rel="noopener" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="mailto:advay.kadam10@gmail.com" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </a>
+      </div>
     </footer>
   </main>
 

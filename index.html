@@ -6,74 +6,67 @@
   <title>Advay Kadam</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Courier+Prime:ital@0;1&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="site.css" />
 </head>
 <body>
 
-  <!-- SIDEBAR -->
-  <aside class="sidebar">
-    <a class="sidebar-name" href="index.html">Advay<br>Kadam</a>
-
-    <div class="sidebar-icons">
-      <a href="https://github.com/Advay-K1" target="_blank" rel="noopener" title="GitHub">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-        </svg>
-      </a>
-      <a href="https://www.linkedin.com/in/advay-kadam/" target="_blank" rel="noopener" title="LinkedIn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-          <rect x="2" y="9" width="4" height="12"/>
-          <circle cx="4" cy="4" r="2"/>
-        </svg>
-      </a>
-      <a href="mailto:advay.kadam10@gmail.com" title="Email">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-          <polyline points="22,6 12,13 2,6"/>
-        </svg>
-      </a>
-    </div>
-
-    <nav class="sidebar-nav">
-      <a href="index.html" class="active">me</a>
-      <a href="research.html">research</a>
-      <a href="industry.html">industry</a>
-    </nav>
-
-    <div class="sidebar-bottom">
-      <a class="sidebar-cv" href="CV/Advay_Kadam.pdf" target="_blank" rel="noopener">Curriculum Vitae ↗</a>
-    </div>
-  </aside>
-
   <!-- MAIN -->
   <main class="content">
+    <header class="site-header">
+      <a class="site-name" href="index.html">Advay Kadam</a>
+      <nav class="site-nav">
+        <a href="index.html" class="active">me</a>
+        <a href="research.html">research</a>
+        <a href="industry.html">industry</a>
+        <a href="CV/Advay_Kadam.pdf" target="_blank" rel="noopener">cv&nbsp;↗</a>
+      </nav>
+    </header>
 
     <header class="post-header">
       <p class="desc">&ldquo;building efficient systems for machine learning&rdquo;</p>
     </header>
 
     <article>
-      <p>I'm a student researcher at the <a href="https://illinois.edu/" target="_blank" rel="noopener"><strong>University of Illinois Urbana&#8209;Champaign</strong></a>, studying Computer Science and Statistics.</p>
-      <p>My work sits at the intersection of <strong>machine learning</strong> and <strong>computer systems</strong> &mdash; I'm broadly interested in building efficient, scalable, and principled computational systems for training and serving large-scale models.</p>
+      <p>I'm a senior at the <a href="https://illinois.edu/" target="_blank" rel="noopener"><strong>University of Illinois Urbana&#8209;Champaign</strong></a>, studying Computer Science and Statistics.</p>
+      <p>I work in <strong>ML systems</strong>, focusing on kernel and compiler optimizations for tensor accelerators, and on <strong>formal verification</strong> of agent-generated kernels.</p>
       <p>Feel free to <a href="mailto:advay.kadam10@gmail.com">reach out</a> if you'd like to chat, collaborate, or grab a coffee!</p>
     </article>
 
     <section id="news">
       <h2 class="section-heading">News</h2>
       <ul class="news-list">
+        <li><span class="news-date">Dec 2026</span> Accepted offer to join IMC Trading as a Software Engineer Intern in Chicago for Summer 2027, working on low-latency C++ execution.</li>
+        <li><span class="news-date">Dec 2026</span> <a href="https://sentryward.io/" target="_blank" rel="noopener">SentryWard</a> (<a href="https://arxiv.org/abs/2611.33817" target="_blank" rel="noopener">paper</a>; formal verification of warp-specialized GPU kernels) submitted to OSDI 2027.</li>
+        <li><span class="news-date">Oct 2026</span> NeuronRL (agentic RL on AWS Trainium) submitted to MLSys 2027.</li>
         <li><span class="news-date">Jul 2026</span> Accepted offer to join Annapurna Labs @ Amazon Web Services as a Machine Learning Engineer Intern on the Kernel Development team for Fall 2026.</li>
         <li><span class="news-date">Jul 2026</span> Joined the Catalyst Group at Carnegie Mellon University as a Visiting Researcher, formalizing PTX asynchronous synchronization semantics for NVIDIA Hopper GPU kernels.</li>
         <li><span class="news-date">Feb 2026</span> Accepted offer to join Amazon as a Software Development Engineer Intern for Summer 2026 in NYC.</li>
-        <li><span class="news-date">Dec 2025</span> Started a new research project on developing kernel fusions for AWS Trainium Hardware at the Supercomputing System & AI Lab (SSAIL) at UIUC.</li>
-        <li><span class="news-date">Aug 2025</span> Completed internship at BNY Mellon, shipping a multi-agent system (MAS) into production.</li>
       </ul>
     </section>
 
     <footer>
       <span>© Advay Kadam</span>
-      <a href="https://github.com/Advay-K1" target="_blank" rel="noopener">GitHub</a>
+      <div class="footer-icons">
+        <a href="https://github.com/Advay-K1" target="_blank" rel="noopener" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/advay-kadam/" target="_blank" rel="noopener" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="mailto:advay.kadam10@gmail.com" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </a>
+      </div>
     </footer>
 
   </main>
